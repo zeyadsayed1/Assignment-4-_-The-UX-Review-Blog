@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The UX Review Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="Css/all.min.css" />
+    <link rel="stylesheet" href="Css/style.css" />
+    <link rel="stylesheet" href="Css/media queries.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="container">
+        <div class="nav d-flex justify-between align-items-center p-10 mt-15">
+          <div class="logo ml-5">
+            <h2>The UX <span>Review</span></h2>
+          </div>
+          <div class="sidemenu p-20" id="sidemenu">
+            <div
+              class="sidemenu-title d-flex justify-between align-items-center py-10"
+            >
+              <h3>MENU</h3>
+              <a href="#" class="icon d-flex justify-center align-items-center">
+                <i class="fa-solid fa-x"></i>
+              </a>
+            </div>
+            <ul class="mt-20">
+              <li><a href="#home">HOME</a></li>
+              <li class="my-20">
+                <a href="#latestArticles">LATEST ARTICLES</a>
+              </li>
+              <li class="my-20 p-relative"><a href="#authors">AUTHORS</a></li>
+              <li><a href="#community">COMMUNITY</a></li>
+            </ul>
+            <div class="subscribe p-relative">
+              <i class="fa-solid fa-rocket"></i>
+              <a href="#community">SUBSCRIBE NOW</a>
+            </div>
+          </div>
+          <div class="overlay"></div>
+          <div class="links d-none xlg-d-block">
+            <ul
+              class="d-flex justify-between align-items-center g-20"
+              id="menu"
+            >
+              <li>
+                <div>
+                  <a href="#home" class="mr-15">HOME</a>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <a href="#latestArticles" class="mr-15">LATEST ARTICLES</a>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <a href="#authors" class="mr-15">AUTHORS</a>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <a href="#community" class="mr-15">COMMUNITY</a>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <input type="checkbox" id="theme-toggle" hidden />
+            <label class="dark-light" for="theme-toggle">
+              <i class="fa-solid fa-moon"></i>
+              <i class="fa-solid fa-sun"></i>
+            </label>
+            <a href="#sidemenu" class="burger-icon mr-5 xlg-d-none">
+              <i class="fa-solid fa-bars"></i>
+            </a>
+          </div>
+          <div class="subscribe d-none xlg-d-block mr-15">
+            <a href="#community">SUBSCRIBE NOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-section p-relative" id="home">
+      <div class="container">
+        <div class="lg-d-flex lg-g p-15">
+          <div class="main-text">
+            <div class="trending p-relative p-10 mb-20">🔥 TRENDING NOW</div>
+            <h1 class="mb-20">
+              <span class="black">BRUTAL</span><br />
+              <span class="red">THOUGHTS</span><br />
+              <span class="blue">BOLD IDEAS</span>
+            </h1>
+            <div class="hero-description mb-20">
+              <p>
+                Raw, unfiltered content about tech, design, and culture. No
+                sugar-coating, just pure truth that hits different.
+              </p>
+            </div>
+            <div class="cta-buttons d-flex align-items-center">
+              <button class="start-reading">
+                <i class="fa-solid fa-rocket"></i><span>START READING</span>
+              </button>
+              <button class="watch">
+                <i class="fa-solid fa-play"></i> <span>WATCH INTRO</span>
+              </button>
+            </div>
+          </div>
+          <div class="p-relative d-flex justify-center align-items-center">
+            <div class="main-img p-relative lg-d-flex my-40">
+              <div class="featured"><span>FEATURED</span></div>
+              <div class="img">
+                <img src="images/hero-img.png" alt="hero img" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="latest-articles-section py-50" id="latestArticles">
+      <div class="container d-flex flex-col">
+        <div class="articles-wrapper d-flex flex-col">
+          <div class="articles">
+            <div class="section-info d-flex">
+              <h3 class="heading-title">LATEST ARTICLES</h3>
+              <span class="fresh-content">🔥 FRESH CONTENT</span>
+            </div>
+            <div class="article d-flex flex-col mt-30 p-25">
+              <div class="img">
+                <img src="images/user-engagement-2.jpg" alt="user engagment" />
+                <div>NEW</div>
+              </div>
+              <div class="article-data">
+                <div class="article-type mb-10">TECH</div>
+                <h4>Why Your Website Needs More Edge</h4>
+                <p class="mb-5">
+                  Exploring the psychological impact of bold, unapologetic
+                  design choices on user engagement and brand perception in the
+                  digital age.
+                </p>
+                <div class="info d-flex flex-col">
+                  <span><i class="fa-solid fa-user"></i> BY ALEX BRUTAL</span>
+                  <span><i class="fa-solid fa-calendar"></i> JAN 8, 2025</span>
+                  <span><i class="fa-solid fa-clock"></i> 5 MIN READ</span>
+                  <span><i class="fa-solid fa-heart"></i> 127</span>
+                </div>
+              </div>
+            </div>
+            <div class="article d-flex flex-col mt-30 p-25">
+              <div class="img">
+                <img
+                  src="images/guide-to-typography.avif"
+                  alt="user engagment"
+                />
+                <div>HOT</div>
+              </div>
+              <div class="article-data">
+                <div class="article-type mb-10">Design</div>
+                <h4>Typography That Screams</h4>
+                <p class="mb-5">
+                  How to choose and implement bold typography that commands
+                  attention without sacrificing readability or user experience
+                </p>
+                <div class="info d-flex flex-col">
+                  <span><i class="fa-solid fa-user"></i> BY Arnold Reeve</span>
+                  <span><i class="fa-solid fa-calendar"></i> JAN 6, 2025</span>
+                  <span><i class="fa-solid fa-clock"></i> 7 MIN READ</span>
+                  <span><i class="fa-solid fa-heart"></i> 89</span>
+                </div>
+              </div>
+            </div>
+            <div class="article d-flex flex-col mt-30 p-25">
+              <div class="img">
+                <img src="images/anti-instagram.jpg" alt="user engagment" />
+                <div>VIRAL</div>
+              </div>
+              <div class="article-data">
+                <div class="article-type mb-10">CULTURE</div>
+                <h4>The Anti-Instagram Movement</h4>
+                <p class="mb-5">
+                  Young creators are abandoning polished feeds for raw,
+                  authentic content that celebrates imperfection and real human
+                  connection.
+                </p>
+                <div class="info d-flex flex-col">
+                  <span><i class="fa-solid fa-user"></i> BY MIKE EDGE</span>
+                  <span><i class="fa-solid fa-calendar"></i> JAN 4, 2025</span>
+                  <span><i class="fa-solid fa-clock"></i> 4 MIN READ</span>
+                  <span><i class="fa-solid fa-heart"></i> 203</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="load-more mt-30 d-flex justify-center align-items-center"
+            >
+              <button>
+                <i class="fa-solid fa-plus"></i> LOAD MORE ARTICLES
+              </button>
+            </div>
+          </div>
+          <div class="side-cards d-flex flex-col">
+            <div class="trendeng p-25">
+              <h4 class="mb-20">TRENDING NOW</h4>
+              <div class="trending-ranking">
+                <div class="d-flex mb-15">
+                  <span class="mr-10">01</span>
+                  <div class="text">
+                    <h5>The Death of Minimalism</h5>
+                    <p>12.5K reads • 🔥 Trending</p>
+                  </div>
+                </div>
+                <div class="d-flex mb-15">
+                  <span class="mr-10">02</span>
+                  <div class="text">
+                    <h5>Chaos as a Design System</h5>
+                    <p>8.2K reads • ⚡ Rising</p>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <span class="mr-10">03</span>
+                  <div class="text">
+                    <h5>Digital Rebellion</h5>
+                    <p>6.7K reads • 💥 Hot</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="categories p-25">
+              <h4 class="mb-20">CATEGORIES</h4>
+              <div>
+                <div>TECH (24)</div>
+                <div class="my-10">DESIGN (18)</div>
+                <div>CULTURE (15)</div>
+                <div class="my-10">OPINION (12)</div>
+                <div>TUTORIALS (9)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="authors" id="authors">
+      <div class="container">
+        <div
+          class="section-info d-flex flex-col align-items-center justify-center mb-50"
+        >
+          <h3 class="heading-title mb-10">MEET THE AUTHORS</h3>
+          <p class="mb-10">The rebels behind the brutal truth</p>
+          <div class="strip"></div>
+        </div>
+        <div class="authors-cards d-flex flex-col">
+          <div
+            class="author p-20 d-flex justify-center align-items-center flex-col"
+          >
+            <div>FOUNDER</div>
+            <div class="img">
+              <img src="images/avatar-1.jpg" alt="alex" />
+            </div>
+            <div
+              class="author-info d-flex justify-center align-items-center flex-col"
+            >
+              <h4 class="mt-20">ALEX BRUTAL</h4>
+              <p class="author-role mt-5">Tech Critic & Design Rebel</p>
+              <p class="mt-15">
+                Destroying conventional wisdom one article at a time. 10+ years
+                fighting the good fight against boring design and corporate BS.
+              </p>
+            </div>
+            <ul class="social mt-20 d-flex justify-center align-items-center">
+              <li class="twitter">
+                <a href="https://x.com" target="_blank"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+              </li>
+              <li class="linkedin">
+                <a href="https://www.linkedin.com/" target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </li>
+              <li class="instagram">
+                <a href="https://www.instagram.com/" target="_blank"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="author p-20 d-flex justify-center align-items-center flex-col"
+          >
+            <div>LEAD</div>
+            <div class="img">
+              <img src="images/avatar-2.jpg" alt="alex" />
+            </div>
+            <div
+              class="author-info d-flex justify-center align-items-center flex-col"
+            >
+              <h4 class="mt-20">Arnold Reeve</h4>
+              <p class="author-role mt-5">UX Anarchist & Visual Provocateur</p>
+              <p class="mt-15">
+                Challenging design norms and creating chaos that actually works.
+                Former corporate designer turned rebel with a cause.
+              </p>
+            </div>
+            <ul class="social mt-20 d-flex justify-center align-items-center">
+              <li class="twitter">
+                <a href="https://x.com" target="_blank"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+              </li>
+              <li class="linkedin">
+                <a href="https://www.linkedin.com/" target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </li>
+              <li class="instagram">
+                <a href="https://www.instagram.com/" target="_blank"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="author p-20 d-flex justify-center align-items-center flex-col"
+          >
+            <div>VIRAL</div>
+            <div class="img">
+              <img src="images/avatar-3.jpg" alt="alex" />
+            </div>
+            <div
+              class="author-info d-flex justify-center align-items-center flex-col"
+            >
+              <h4 class="mt-20">MIKE EDGE</h4>
+              <p class="author-role mt-5">Cultural Critic & Trend Destroyer</p>
+              <p class="mt-15">
+                Dissecting digital culture and exposing the truth behind viral
+                trends. No filter, just facts that cut through the noise.
+              </p>
+            </div>
+            <ul class="social mt-20 d-flex justify-center align-items-center">
+              <li class="twitter">
+                <a href="https://x.com" target="_blank"
+                  ><i class="fa-brands fa-twitter"></i
+                ></a>
+              </li>
+              <li class="linkedin">
+                <a href="https://www.linkedin.com/" target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+              </li>
+              <li class="instagram">
+                <a href="https://www.instagram.com/" target="_blank"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="community" id="community">
+      <div class="container">
+        <div
+          class="section-info d-flex justify-center align-items-center flex-col mb-50"
+        >
+          <h3 class="heading-title mb-10">JOIN THE REBELLION</h3>
+          <p class="mb-10">Where rebels gather to change the digital world</p>
+          <div class="strip"></div>
+        </div>
+        <div class="wrapper d-flex justify-center align-items-center flex-col">
+          <div class="features p-10">
+            <h4>BECOME PART OF SOMETHING BIGGER</h4>
+            <div class="text-box p-15 mb-20">
+              <p>
+                Join thousands of designers, developers, and digital rebels who
+                are tired of the same old boring content. Our community is where
+                raw ideas meet bold execution and real change happens.
+              </p>
+            </div>
+            <div class="features-holder mb-30">
+              <div class="feature d-flex align-items-center mb-20">
+                <div class="icon"><i class="fa-solid fa-check"></i></div>
+                <span class="text"
+                  >Weekly brutal insights newsletter with exclusive
+                  content</span
+                >
+              </div>
+              <div class="feature d-flex align-items-center mb-20">
+                <div class="icon"><i class="fa-brands fa-discord"></i></div>
+                <span class="text"
+                  >Exclusive community Discord access for real-time
+                  discussions</span
+                >
+              </div>
+              <div class="feature d-flex align-items-center mb-20">
+                <div class="icon"><i class="fa-solid fa-star"></i></div>
+                <span class="text"
+                  >Early access to new articles before they go public</span
+                >
+              </div>
+              <div class="feature d-flex align-items-center">
+                <div class="icon"><i class="fa-solid fa-pen"></i></div>
+                <span class="text"
+                  >Submit your own brutal takes and get featured</span
+                >
+              </div>
+            </div>
+            <div class="join-now">
+              <button>
+                <i class="fa-solid fa-rocket"></i> JOIN NOW - IT'S FREE
+              </button>
+            </div>
+          </div>
+          <div class="our-feedback p-20">
+            <h5 class="mb-15">WHAT REBELS ARE SAYING</h5>
+            <div class="replyes">
+              <div class="feedback-box p-15 mb-20">
+                <p class="mb-15">
+                  "Finally, a blog that tells it like it is. No corporate BS,
+                  just pure truth about what's really happening in tech. This is
+                  the wake-up call our industry needed."
+                </p>
+                <div class="client-info d-flex align-items-center">
+                  <div class="img mr-10">
+                    <img src="images/avatar-4.avif" alt="Mark T" />
+                  </div>
+                  <div class="client-job">
+                    <div class="name">Mark T.</div>
+                    <div class="job">Senior Designer at Meta</div>
+                  </div>
+                </div>
+              </div>
+              <div class="feedback-box p-15 mb-20">
+                <p class="mb-15">
+                  "The UX Review changed how I think about design. It's raw,
+                  honest, and exactly what our industry needs. Every article
+                  challenges my assumptions."
+                </p>
+                <div class="client-info d-flex align-items-center">
+                  <div class="img mr-10">
+                    <img src="images/avatar-5.jpg" alt="ALEX M." />
+                  </div>
+                  <div class="client-job">
+                    <div class="name">ALEX M.</div>
+                    <div class="job">Lead Developer at Stripe</div>
+                  </div>
+                </div>
+              </div>
+              <div class="feedback-box p-15">
+                <p class="mb-15">
+                  "The most authentic voice in digital culture. Every article
+                  challenges my assumptions and makes me think differently about
+                  the work I do."
+                </p>
+                <div class="client-info d-flex align-items-center">
+                  <div class="img mr-10">
+                    <img src="images/avatar-6.avif" alt="James K." />
+                  </div>
+                  <div class="client-job">
+                    <div class="name">James K.</div>
+                    <div class="job">Creative Director at Adobe</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <div class="container">
+        <div class="footer-wraper d-flex flex-col">
+          <div class="review">
+            <div class="head d-flex align-items-center">
+              <span><i class="fa-solid fa-pen-nib"></i></span>
+              <h3>THE UX REVIEW</h3>
+            </div>
+            <p>
+              Raw, unfiltered thoughts on tech, design, and digital culture. No
+              compromise, no corporate speak, just brutal truth that matters.
+            </p>
+          </div>
+          <div class="categories">
+            <h3 class="mb-10">CATEGORIES</h3>
+            <ul class="d-flex flex-col">
+              <li class="my-20"><a href="#">TECH</a></li>
+              <li class="mb-20"><a href="#">DESIGN</a></li>
+              <li class="mb-20"><a href="#">CULTURE</a></li>
+              <li class="mb-20"><a href="#">OPINION</a></li>
+              <li class="mb-20"><a href="#">TUTORIALS</a></li>
+            </ul>
+          </div>
+          <div class="newsletter">
+            <h3 class="mb-20">NEWSLETTER</h3>
+            <p class="mb-20">
+              Get brutal insights delivered weekly. No spam, just truth that
+              cuts through the noise.
+            </p>
+            <input
+              class="mb-20"
+              type="email"
+              placeholder="YOUR EMAIL ADDRESS"
+            />
+            <button class="subscribe">SUBSCRIBE</button>
+          </div>
+        </div>
+        <div class="all-rights pt-20">
+          <div>
+            <p>© 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.</p>
+          </div>
+          <ul class="d-flex justify-center mt-20 align-items-center">
+            <li><a href="#">PRIVACY POLICY</a></li>
+            <li><a href="#">TERMS OF USE</a></li>
+            <li><a href="#">COOKIE POLICY</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
